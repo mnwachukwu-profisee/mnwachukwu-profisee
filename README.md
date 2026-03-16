@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I'm a software engineer for Profisee, a leader in Master Data Management.
+
+Learn more about our product offerings [here](https://profisee.com)!
+
 <!--
 **mnwachukwu-profisee/mnwachukwu-profisee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
